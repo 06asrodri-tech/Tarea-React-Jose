@@ -1,0 +1,125 @@
+/* 🎯 RESET BÁSICO */
+* {
+  box-sizing: border-box;
+}
+
+/* 🖤 FONDO GENERAL (por si acaso) */
+.spidey-bg {
+  background: #0a0a0a;
+}
+
+/* 🧭 NAVBAR */
+.spidey-navbar {
+  background: #111;
+  border-bottom: 3px solid black;
+}
+
+.spidey-navbar .navbar-brand {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* 🦶 FOOTER */
+.spidey-footer {
+  background: #111;
+  color: white;
+  border-top: 3px solid black;
+}
+
+/* 📰 GRID DE POSTS */
+.spidey-grid {
+  display: block;
+}
+/* 🃏 CARDS ESTILO CÓMIC */
+.spidey-card {
+  background: white;
+  color: black;
+  border: 3px solid black;
+  box-shadow: 10px 10px 0px black;
+  padding: 20px;
+  width: calc(50% - 20px); /* 💥 2 por fila */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 180px; /* 💥 esto las hace más uniformes */
+  transition: transform 0.2s ease;
+  width: 100%;
+  .spidey-card {
+  background: white;
+  color: black;
+  border: 3px solid black;
+  box-shadow: 6px 6px 0px black;
+  padding: 20px;
+
+  margin-bottom: 30px; /* 💥 separación vertical */
+}
+}
+
+.spidey-card:nth-child(even) {
+  background: #1a1a1a;
+  color: white;
+}
+
+.spidey-card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+/* 📝 TEXTO */
+.spidey-card h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.spidey-card p {
+  margin: 0;
+}
+.posts-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+
+.speech {
+  background: inherit;
+  border-top: 2px solid black;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.speech::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  left: 20px;
+  border-width: 15px 10px 0;
+  border-style: solid;
+  border-color: black transparent transparent;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .spidey-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.container {
+  padding-bottom: 40px;
+}
+@media (max-width: 768px) {
+  .spidey-grid {
+    grid-template-columns: 1fr; /* una sola columna */
+  }
+}
+.posts-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}@media (max-width: 768px) {
+  .spidey-card {
+    width: 100%;
+  }
+}
